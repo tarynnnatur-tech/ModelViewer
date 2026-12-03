@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login — MyBud</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script defer src="js/app.js"></script>
+</head>
+
+<body class="login-page-body">
+  <header class="site-header">
+    <nav class="navbar" aria-label="Primary Navigation">
+      <div class="nav-group nav-left">
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Open menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
+        <a href="index.html" class="nav-item nav-tab">Home</a>
+        <span class="nav-divider" aria-hidden="true"></span>
+        <a href="index.html?filter=new" class="nav-item nav-tab">New</a>
+        <span class="nav-divider" aria-hidden="true"></span>
+        <a href="index.html?filter=sale" class="nav-item nav-tab">Sale</a>
+      </div>
+
+      <a href="index.html" class="brand-logo" aria-label="MyBud Home">My<span class="brand-accent">Bud</span></a>
+
+      <div class="nav-group nav-right">
+        <a href="login.html" class="nav-item nav-login is-active" aria-current="page">Login</a>
+        <span class="nav-divider" aria-hidden="true"></span>
+        <button type="button" class="nav-icon-btn" id="searchToggleBtn" aria-label="Search characters">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"></circle>
+            <line x1="16.5" y1="16.5" x2="21" y2="21"></line>
+          </svg>
+        </button>
+        <span class="nav-divider" aria-hidden="true"></span>
+        <button type="button" class="nav-icon-btn" id="cartToggleBtn" aria-label="Open shopping bag">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="9" cy="20" r="1.5"></circle>
+            <circle cx="18" cy="20" r="1.5"></circle>
+            <path d="M3 4h2.2l2.4 10.6a1.5 1.5 0 0 0 1.5 1.2h8.7a1.5 1.5 0 0 0 1.45-1.15L21 7H6.2"></path>
+          </svg>
+          <span class="cart-badge" id="cartBadge" hidden>0</span>
+        </button>
+      </div>
+    </nav>
+
+    <div class="mobile-drawer" id="mobileDrawer">
+      <a href="index.html" class="nav-item nav-tab">Home</a>
+      <a href="index.html?filter=new" class="nav-item nav-tab">New</a>
+      <a href="index.html?filter=sale" class="nav-item nav-tab">Sale</a>
+      <a href="login.html" class="nav-item nav-login is-active">Login</a>
+    </div>
+
+    <div class="search-bar-panel" id="searchBarPanel" hidden>
+      <form class="search-bar-inner" id="searchForm">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="11" cy="11" r="7"></circle>
+          <line x1="16.5" y1="16.5" x2="21" y2="21"></line>
+        </svg>
+        <input type="search" class="search-input" id="searchInput" placeholder="Search MyBud characters..."
+          aria-label="Search characters">
+        <button type="button" class="search-clear-btn" id="searchClearBtn">Clear</button>
+      </form>
+    </div>
+  </header>
+
+  <main class="login-main">
+    <section class="login-card" aria-label="MyBud Account Login">
+      <div class="login-mascot-panel">
+        <div class="login-mascot-stage" id="zekeMascotStage" role="img"
+          aria-label="Animated 3D-style Zeke character waving hello every 3 seconds">
+          <svg class="zeke-svg" viewBox="65 18 300 468" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <radialGradient id="floorShadow" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#3b4554" stop-opacity="0.30" />
+                <stop offset="55%" stop-color="#3b4554" stop-opacity="0.12" />
+                <stop offset="100%" stop-color="#3b4554" stop-opacity="0" />
+              </radialGradient>
+
+              <radialGradient id="clayHead" cx="54%" cy="35%" r="64%">
+                <stop offset="0%" stop-color="#ffffff" />
+                <stop offset="38%" stop-color="#edf0f5" />
+                <stop offset="76%" stop-color="#c3ccd7" />
+                <stop offset="100%" stop-color="#96a3b3" />
+              </radialGradient>
+
+              <linearGradient id="clayHair" x1="34%" y1="4%" x2="66%" y2="96%">
+                <stop offset="0%" stop-color="#ffffff" />
+                <stop offset="34%" stop-color="#e5eaf0" />
+                <stop offset="72%" stop-color="#c0cad6" />
+                <stop offset="100%" stop-color="#96a3b3" />
+              </linearGradient>
+
+              <radialGradient id="earRecess" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#7c8999" stop-opacity="0.28" />
+                <stop offset="100%" stop-color="#7c8999" stop-opacity="0" />
+              </radialGradient>
+
+              <radialGradient id="clayEarL" cx="60%" cy="34%" r="68%">
+                <stop offset="0%" stop-color="#f4f6f9" />
+                <stop offset="54%" stop-color="#ced6e0" />
+                <stop offset="100%" stop-color="#8f9bab" />
+              </radialGradient>
+
+              <radialGradient id="clayEarR" cx="40%" cy="34%" r="68%">
+                <stop offset="0%" stop-color="#ffffff" />
+                <stop offset="52%" stop-color="#d8dfe8" />
+                <stop offset="100%" stop-color="#96a3b3" />
+              </radialGradient>
+
+              <radialGradient id="foreheadShadow" cx="50%" cy="20%" r="65%">
+                <stop offset="0%" stop-color="#5a6777" stop-opacity="0.36" />
+                <stop offset="60%" stop-color="#697687" stop-opacity="0.14" />
+                <stop offset="100%" stop-color="#697687" stop-opacity="0" />
+              </radialGradient>
+
+              <linearGradient id="clayTorso" x1="36%" y1="6%" x2="68%" y2="98%">
+                <stop offset="0%" stop-color="#f8fafc" />
+                <stop offset="46%" stop-color="#e2e7ef" />
+                <stop offset="84%" stop-color="#c0c9d5" />
+                <stop offset="100%" stop-color="#95a1b0" />
+              </linearGradient>
+
+              <radialGradient id="chinShadow" cx="50%" cy="20%" r="65%">
+                <stop offset="0%" stop-color="#586473" stop-opacity="0.44" />
+                <stop offset="55%" stop-color="#586473" stop-opacity="0.16" />
+                <stop offset="100%" stop-color="#586473" stop-opacity="0" />
+              </radialGradient>
+
+              <radialGradient id="armCreaseGrad" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#586473" stop-opacity="0.34" />
+                <stop offset="65%" stop-color="#586473" stop-opacity="0.10" />
+                <stop offset="100%" stop-color="#586473" stop-opacity="0" />
+              </radialGradient>
+
+              <linearGradient id="hemShadow" x1="50%" y1="0%" x2="50%" y2="100%">
+                <stop offset="0%" stop-color="#556170" stop-opacity="0.46" />
+                <stop offset="55%" stop-color="#556170" stop-opacity="0.14" />
+                <stop offset="100%" stop-color="#556170" stop-opacity="0" />
+              </linearGradient>
+
+              <linearGradient id="clayArmL" x1="78%" y1="18%" x2="8%" y2="82%">
+                <stop offset="0%" stop-color="#eef2f6" />
+                <stop offset="42%" stop-color="#d8dfe8" />
+                <stop offset="84%" stop-color="#b4bfcc" />
+                <stop offset="100%" stop-color="#919dac" />
+              </linearGradient>
+
+              <linearGradient id="clayArmR" x1="22%" y1="18%" x2="92%" y2="82%">
+                <stop offset="0%" stop-color="#eaedf2" />
+                <stop offset="44%" stop-color="#d5dce5" />
+                <stop offset="84%" stop-color="#b2bdca" />
+                <stop offset="100%" stop-color="#8f9cab" />
+              </linearGradient>
+
+              <linearGradient id="clayPantsBase" x1="50%" y1="0%" x2="50%" y2="100%">
+                <stop offset="0%" stop-color="#e5eaf0" />
+                <stop offset="55%" stop-color="#d5dde7" />
+                <stop offset="100%" stop-color="#b5c0cd" />
+              </linearGradient>
+
+              <linearGradient id="legOuterShadeL" x1="0%" y1="50%" x2="100%" y2="50%">
+                <stop offset="0%" stop-color="#7c8999" stop-opacity="0.42" />
+                <stop offset="55%" stop-color="#ffffff" stop-opacity="0.22" />
+                <stop offset="100%" stop-color="#7c8999" stop-opacity="0" />
+              </linearGradient>
+
+              <linearGradient id="legOuterShadeR" x1="100%" y1="50%" x2="0%" y2="50%">
+                <stop offset="0%" stop-color="#7c8999" stop-opacity="0.36" />
+                <stop offset="55%" stop-color="#ffffff" stop-opacity="0.28" />
+                <stop offset="100%" stop-color="#7c8999" stop-opacity="0" />
+              </linearGradient>
+
+              <radialGradient id="crotchCrease" cx="50%" cy="65%" r="55%">
+                <stop offset="0%" stop-color="#596675" stop-opacity="0.42" />
+                <stop offset="65%" stop-color="#596675" stop-opacity="0.14" />
+                <stop offset="100%" stop-color="#596675" stop-opacity="0" />
+              </radialGradient>
+
+              <linearGradient id="cuffShadow" x1="50%" y1="0%" x2="50%" y2="100%">
+                <stop offset="0%" stop-color="#556170" stop-opacity="0.46" />
+                <stop offset="100%" stop-color="#556170" stop-opacity="0" />
+              </linearGradient>
+
+              <radialGradient id="clayShoe" cx="48%" cy="24%" r="68%">
+                <stop offset="0%" stop-color="#ffffff" />
+                <stop offset="46%" stop-color="#dfe5ed" />
+                <stop offset="82%" stop-color="#b4c0cd" />
+                <stop offset="100%" stop-color="#8b97a7" />
+              </radialGradient>
+
+              <linearGradient id="soleShadow" x1="50%" y1="0%" x2="50%" y2="100%">
+                <stop offset="0%" stop-color="#647080" stop-opacity="0" />
+                <stop offset="100%" stop-color="#5a6675" stop-opacity="0.32" />
+              </linearGradient>
+
+              <clipPath id="pantsClip">
+                <path
+                  d="M 157 293 L 243 293 C 253 326 264 362 274 397 C 278 411 275 420 267 424 C 252 429 218 429 205 424 C 204 398 203 368 200 342 C 197 368 196 398 195 424 C 182 429 148 429 133 424 C 125 420 122 411 126 397 C 136 362 147 326 157 293 Z" />
+              </clipPath>
+            </defs>
+
+            <ellipse class="zeke-floor-shadow" cx="200" cy="466" rx="90" ry="13" fill="url(#floorShadow)" />
+
+            <g class="zeke-body">
+              <!-- Chunky Bulbous Shoes -->
+              <g>
+                <path
+                  d="M 114 454 C 114 429 132 414 156 414 C 180 414 198 426 199 448 L 199 462 C 199 465 182 466 156 466 C 128 466 114 464 114 454 Z"
+                  fill="url(#clayShoe)" />
+                <path
+                  d="M 114 454 C 114 450 132 456 156 456 C 180 456 199 452 199 456 L 199 462 C 199 465 182 466 156 466 C 128 466 114 464 114 454 Z"
+                  fill="url(#soleShadow)" />
+
+                <path
+                  d="M 201 448 C 202 426 220 414 244 414 C 268 414 286 429 286 454 C 286 464 272 466 244 466 C 218 466 201 465 201 462 Z"
+                  fill="url(#clayShoe)" />
+                <path
+                  d="M 201 456 C 201 452 220 456 244 456 C 268 456 286 450 286 454 C 286 464 272 466 244 466 C 218 466 201 465 201 462 Z"
+                  fill="url(#soleShadow)" />
+
+                <ellipse cx="200" cy="452" rx="3.5" ry="12" fill="#647080" opacity="0.24" />
+                <path d="M 131 421 C 148 428 178 428 194 422 L 195 432 C 176 437 148 437 130 430 Z"
+                  fill="url(#cuffShadow)" />
+                <path d="M 206 422 C 222 428 252 428 269 421 L 270 430 C 252 437 224 437 205 432 Z"
+                  fill="url(#cuffShadow)" />
+              </g>
+
+              <!-- Flared Baggy Clay Pants -->
+              <g>
+                <path
+                  d="M 157 293 L 243 293 C 253 326 264 362 274 397 C 278 411 275 420 267 424 C 252 429 218 429 205 424 C 204 398 203 368 200 342 C 197 368 196 398 195 424 C 182 429 148 429 133 424 C 125 420 122 411 126 397 C 136 362 147 326 157 293 Z"
+                  fill="url(#clayPantsBase)" />
+                <g clip-path="url(#pantsClip)">
+                  <rect x="120" y="292" width="80" height="140" fill="url(#legOuterShadeL)" />
+                  <rect x="200" y="292" width="80" height="140" fill="url(#legOuterShadeR)" />
+                  <ellipse cx="200" cy="390" rx="16" ry="52" fill="url(#crotchCrease)" />
+                  <rect x="152" y="294" width="96" height="18" fill="url(#hemShadow)" />
+                </g>
+              </g>
+
+              <!-- Left Resting Arm -->
+              <g class="zeke-left-arm">
+                <path
+                  d="M 168 200 C 149 204 134 226 125 256 C 117 284 112 312 115 326 C 118 337 128 340 138 338 C 148 336 154 326 155 310 C 156 286 159 262 167 238 C 170 226 173 206 168 200 Z"
+                  fill="url(#clayArmL)" />
+              </g>
+
+              <!-- Waving Right Arm (behind torso shoulder seam, rounded cap centered on pivot 242,218) -->
+              <g class="zeke-waving-arm">
+                <path
+                  d="M 227 216 C 228 204 242 199 253 206 C 263 213 271 234 277 258 C 284 285 288 312 285 326 C 282 337 272 340 262 338 C 252 336 246 326 245 310 C 244 286 241 262 233 238 C 229 229 227 222 227 216 Z"
+                  fill="url(#clayArmR)" />
+              </g>
+
+              <!-- Smooth Pullover Torso -->
+              <g>
+                <path
+                  d="M 176 196 C 165 198 158 205 156 218 C 154 233 155 258 155 283 C 155 297 164 303 200 303 C 236 303 245 297 245 283 C 245 258 246 233 244 218 C 242 205 235 198 224 196 Z"
+                  fill="url(#clayTorso)" />
+                <ellipse cx="157" cy="264" rx="7" ry="30" fill="url(#armCreaseGrad)" />
+                <ellipse cx="243" cy="264" rx="7" ry="30" fill="url(#armCreaseGrad)" />
+                <ellipse cx="200" cy="202" rx="33" ry="12" fill="url(#chinShadow)" />
+              </g>
+
+              <!-- Head, Ears & Sculpted Spiky Clay Hair -->
+              <g class="zeke-head-group">
+                <ellipse cx="136" cy="159" rx="16" ry="25" transform="rotate(-11 136 159)" fill="url(#clayEarL)" />
+                <ellipse cx="138" cy="161" rx="8" ry="14" transform="rotate(-11 138 161)" fill="url(#earRecess)" />
+                <ellipse cx="264" cy="159" rx="16" ry="25" transform="rotate(11 264 159)" fill="url(#clayEarR)" />
+                <ellipse cx="262" cy="161" rx="8" ry="14" transform="rotate(11 262 161)" fill="url(#earRecess)" />
+
+                <ellipse cx="200" cy="144" rx="59" ry="56" fill="url(#clayHead)" />
+
+                <path
+                  d="M 145 144 C 148 168 154 170 154 148 C 159 152 169 154 176 135 C 187 130 205 154 215 151 C 225 148 227 128 235 129 C 243 130 248 159 257 159 C 263 159 264 144 262 134 L 252 104 L 146 104 Z"
+                  fill="url(#foreheadShadow)" />
+
+                <path d="M 145 162
+                         C 142 152 141 142 138 138
+                         C 124 139 111 134 111 124
+                         C 111 114 123 111 136 108
+                         C 138 92 134 72 142 68
+                         C 150 64 162 79 173 88
+                         C 184 72 197 43 207 43
+                         C 217 43 224 72 234 86
+                         C 245 79 254 71 261 73
+                         C 268 75 267 93 265 106
+                         C 278 110 290 114 290 124
+                         C 290 134 277 139 264 138
+                         C 260 144 257 152 252 152
+                         C 244 152 238 119 229 118
+                         C 221 117 221 142 211 141
+                         C 199 140 185 117 177 117
+                         C 169 117 167 143 159 143
+                         C 154 143 151 130 149 124
+                         C 148 138 150 154 146 162 Z" fill="url(#clayHair)" />
+              </g>
+            </g>
+          </svg>
+        </div>
+
+
+
+      </div>
+      </div>
+
+      <div class="login-form-panel">
+        <div class="welcome-bubble-header">
+          <h1 class="welcome-title">WELCOME!</h1>
+        </div>
+
+        <div class="login-form-body">
+          <div class="login-form-container" id="loginFormContainer">
+            <form class="login-form" id="loginForm" novalidate>
+              <div class="form-row">
+                <label class="form-label" for="loginEmail">Email</label>
+                <input class="form-input" type="email" id="loginEmail" name="email" placeholder="you@example.com"
+                  autocomplete="email" required>
+              </div>
+
+              <div class="form-row">
+                <label class="form-label" for="loginPassword">Password</label>
+                <input class="form-input" type="password" id="loginPassword" name="password" placeholder="••••••••"
+                  autocomplete="current-password" required>
+              </div>
+
+              <p class="form-feedback" id="loginFeedback" role="alert"></p>
+
+              <div class="login-submit-wrap">
+                <button type="submit" class="login-submit-btn">LOG IN</button>
+              </div>
+            </form>
+
+            <div class="oauth-divider">or sign up with</div>
+
+            <div class="oauth-row">
+              <button type="button" class="oauth-pill-btn" id="googleSignInBtn">Google</button>
+              <span class="oauth-sep" aria-hidden="true"></span>
+              <button type="button" class="oauth-pill-btn" id="appleSignInBtn">Apple</button>
+            </div>
+          </div>
+
+          <div class="signed-in-panel" id="signedInPanel" hidden>
+            <div class="signed-in-avatar" id="signedInAvatar" aria-hidden="true">B</div>
+            <h2 class="signed-in-title" id="signedInName">Signed in</h2>
+            <p class="signed-in-subtitle" id="signedInEmail"></p>
+            <div class="signed-in-actions">
+              <a href="index.html" class="btn-secondary">Browse Characters</a>
+              <button type="button" class="login-submit-btn" id="signOutBtn">SIGN OUT</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping Bag" hidden>
+    <div class="cart-header">
+      <h2>Your Bag</h2>
+      <button type="button" class="cart-close-btn" id="cartCloseBtn" aria-label="Close bag">&times;</button>
+    </div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-footer">
+      <div class="cart-subtotal">
+        <span>Subtotal</span>
+        <span id="cartSubtotal">$0</span>
+      </div>
+      <button type="button" class="checkout-btn" id="checkoutBtn" disabled>Checkout</button>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+
+</html>
