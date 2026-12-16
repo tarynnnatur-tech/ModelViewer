@@ -12,8 +12,13 @@ const PRODUCTS = [
     originalPrice: null,
     isNew: true,
     isSale: false,
-    model: "assets/Meshy_AI_Blue_Cap_Buddy_1119230753_generate.glb",
+    model: "figure3/3dstagermodel3 copy.glb",
     cameraOrbit: "15deg 78deg 105%",
+    variants: [
+      { id: "figure3-2", label: "Kip — Forest Green", src: "figure3/3dstagermodel3 copy.glb" },
+      { id: "figure3-1", label: "Kip — Sky Blue", src: "figure3/3dstagermodel3.glb" },
+      { id: "figure3-3", label: "Kip — Deep Navy", src: "figure3/3dstagermodel3 copy 2.glb" }
+    ],
     description:
       "Kip brings easygoing street-studio charm to your desk with his signature oversized cap, rounded clay proportions, and relaxed stance. Sculpted in a velvety matte finish so every light angle highlights his clean silhouette.",
     specs: [
@@ -31,8 +36,13 @@ const PRODUCTS = [
     originalPrice: null,
     isNew: true,
     isSale: false,
-    model: "assets/Meshy_AI_Cozy_Clay_Companion_1116195529_generate.glb",
+    model: "figure2/3dstagermodel2.glb",
     cameraOrbit: "0deg 78deg 105%",
+    variants: [
+      { id: "figure2-1", label: "Mochi — Espresso", src: "figure2/3dstagermodel2.glb" },
+      { id: "figure2-2", label: "Mochi — Umber", src: "figure2/3dstagermodel2 copy.glb" },
+      { id: "figure2-3", label: "Mochi — Slate", src: "figure2/3dstagermodel2 copy 2.glb" }
+    ],
     description:
       "Mochi is sculpted for calm workspaces and cozy shelves, pairing soft rounded contours with a balanced minimal posture. Designed to blend effortlessly into sunlit desks, minimalist plinths, or modern studio rooms.",
     specs: [
@@ -50,8 +60,13 @@ const PRODUCTS = [
     originalPrice: 50,
     isNew: false,
     isSale: true,
-    model: "assets/Meshy_AI_Spiky_Dreamer_1116032426_generate.glb",
+    model: "figure1/3dstagermodel.glb",
     cameraOrbit: "-15deg 78deg 105%",
+    variants: [
+      { id: "figure1-1", label: "Zeke — Cobalt", src: "figure1/3dstagermodel.glb" },
+      { id: "figure1-2", label: "Zeke — Violet", src: "figure1/3dstagermodel copy.glb" },
+      { id: "figure1-3", label: "Zeke — Amber", src: "figure1/3dstagermodel copy 2.glb" }
+    ],
     description:
       "Zeke stands out with his sculpted spiky crown, chunky rounded ears, and wide-leg studio silhouette. Equal parts playful and architectural, he anchors any shelf display with unmistakable MyBud character.",
     specs: [
@@ -60,14 +75,102 @@ const PRODUCTS = [
       { label: "Height", value: "5.4 in (13.7 cm)" },
       { label: "Preview", value: "Interactive 360° 3D + AR" }
     ]
+  },
+  {
+    id: "taro",
+    name: "Taro",
+    tagline: "Collector Edition",
+    price: 50,
+    originalPrice: null,
+    isNew: false,
+    isSale: false,
+    model: "figure4/3dstagermodel4.glb",
+    cameraOrbit: "0deg 78deg 105%",
+    variants: [
+      { id: "figure4-1", label: "Taro — Charcoal", src: "figure4/3dstagermodel4.glb" },
+      { id: "figure4-2", label: "Taro — Stone Grey", src: "figure4/3dstagermodel4 copy.glb" },
+      { id: "figure4-3", label: "Taro — Midnight", src: "figure4/3dstagermodel4 copy 2.glb" }
+    ],
+    description:
+      "Taro pairs crisp sculpted contours with a warm matte finish and studio-balanced stance, crafted to stand out cleanly on any desk or display shelf.",
+    specs: [
+      { label: "Edition", value: "Collector Edition" },
+      { label: "Material", value: "Matte Soft-Touch Resin" },
+      { label: "Height", value: "5.2 in (13.2 cm)" },
+      { label: "Preview", value: "Interactive 360° 3D + AR" }
+    ]
+  },
+  {
+    id: "lumi",
+    name: "Lumi",
+    tagline: "Studio Clay Series",
+    price: 50,
+    originalPrice: null,
+    isNew: false,
+    isSale: false,
+    model: "figure5/3dstagermodel7.glb",
+    cameraOrbit: "0deg 78deg 105%",
+    variants: [
+      { id: "figure5-1", label: "Lumi — Terracotta", src: "figure5/3dstagermodel7.glb" },
+      { id: "figure5-2", label: "Lumi — Slate Blue", src: "figure5/3dstagermodel7 copy.glb" },
+      { id: "figure5-3", label: "Lumi — Plum", src: "figure5/3dstagermodel7 copy 2.glb" }
+    ],
+    description:
+      "Lumi features rich tonal colorways and smooth clay-inspired proportions, designed for effortless 360° viewing and shelf styling.",
+    specs: [
+      { label: "Edition", value: "Studio Clay Series" },
+      { label: "Material", value: "Matte Soft-Touch Resin" },
+      { label: "Height", value: "5.2 in (13.2 cm)" },
+      { label: "Preview", value: "Interactive 360° 3D + AR" }
+    ]
+  },
+  {
+    id: "max",
+    name: "Max",
+    tagline: "Warm Neutral Edition",
+    price: 50,
+    originalPrice: null,
+    isNew: false,
+    isSale: false,
+    model: "figure6/3dstagermodel6.glb",
+    cameraOrbit: "0deg 78deg 105%",
+    variants: [
+      { id: "figure6-1", label: "Max — Espresso", src: "figure6/3dstagermodel6.glb" },
+      { id: "figure6-2", label: "Max — Caramel", src: "figure6/3dstagermodel6 copy.glb" }
+    ],
+    description:
+      "Max brings warm neutral tones and soft sculptural geometry together in a compact collectible silhouette built for modern workspaces.",
+    specs: [
+      { label: "Edition", value: "Warm Neutral Edition" },
+      { label: "Material", value: "Matte Soft-Touch Resin" },
+      { label: "Height", value: "5.2 in (13.2 cm)" },
+      { label: "Preview", value: "Interactive 360° 3D + AR" }
+    ]
+  },
+  {
+    id: "otis",
+    name: "Otis",
+    tagline: "Metallic Finish Series",
+    price: 50,
+    originalPrice: null,
+    isNew: false,
+    isSale: false,
+    model: "figure7/3dstagermodel5 copy 2.glb",
+    cameraOrbit: "0deg 78deg 105%",
+    variants: [
+      { id: "figure7-3", label: "Otis — Silver", src: "figure7/3dstagermodel5 copy 2.glb" },
+      { id: "figure7-1", label: "Otis — Bronze", src: "figure7/3dstagermodel5.glb" },
+      { id: "figure7-2", label: "Otis — Gold", src: "figure7/3dstagermodel5 copy.glb" }
+    ],
+    description:
+      "Otis showcases a sleek metallic finish across three signature metal tones, catching studio highlights from every angle.",
+    specs: [
+      { label: "Edition", value: "Metallic Finish Series" },
+      { label: "Material", value: "Metallic Finish Resin" },
+      { label: "Height", value: "5.2 in (13.2 cm)" },
+      { label: "Preview", value: "Interactive 360° 3D + AR" }
+    ]
   }
-];
-
-const BACKGROUNDS = [
-  { id: "wood-table", label: "Sunlit Wood Table", src: "assets/image.png" },
-  { id: "studio-plinth", label: "Minimalist Plinth", src: "assets/image copy.png" },
-  { id: "dark-loft", label: "Modern Dark Loft", src: "assets/image copy 2.png" },
-  { id: "glass-hall", label: "Glass Studio Hallway", src: "assets/image copy 3.png" }
 ];
 
 const STORAGE_CART_KEY = "mybud_cart_v1";
@@ -437,7 +540,7 @@ function renderProducts() {
           <div class="product-viewport">
             ${badgeHTML}
             <model-viewer
-              src="${product.model}"
+              src="${encodeURI(product.model)}"
               alt="${escapeHTML(product.name)} 3D character"
               camera-controls
               touch-action="pan-y"
@@ -505,7 +608,7 @@ function initHomepage() {
 }
 
 /* ==========================================================================
-   Product Detail Page — Layout & Background Switcher
+   Product Detail Page — Layout & 3D Model Variant Switcher
    ========================================================================== */
 
 function initProductDetailPage() {
@@ -518,23 +621,20 @@ function initProductDetailPage() {
 
   document.title = `${product.name} — MyBud`;
 
-  const viewport = document.getElementById("detailViewport");
   const viewer = document.getElementById("detailModelViewer");
   const badge = document.getElementById("detailBadge");
   const titleEl = document.getElementById("detailTitle");
   const priceEl = document.getElementById("detailPrice");
   const descEl = document.getElementById("detailDescription");
   const specsEl = document.getElementById("detailSpecs");
-  const bgPicker = document.getElementById("detailBgPicker");
+  const modelPicker = document.getElementById("detailModelPicker");
   const moreBtn = document.getElementById("moreDetailsBtn");
   const morePanel = document.getElementById("moreDetailsPanel");
   const addBtn = document.getElementById("detailAddToCartBtn");
 
-  if (viewer) {
-    viewer.setAttribute("src", product.model);
-    viewer.setAttribute("alt", `${product.name} 3D character`);
-    viewer.setAttribute("camera-orbit", product.cameraOrbit);
-  }
+  const variants = product.variants && product.variants.length > 0
+    ? product.variants
+    : [{ id: `${product.id}-default`, label: product.name, src: product.model }];
 
   if (badge) {
     if (product.isSale) {
@@ -577,42 +677,52 @@ function initProductDetailPage() {
       .join("");
   }
 
-  function applyBackground(bgId) {
-    const selected = BACKGROUNDS.find((bg) => bg.id === bgId) || BACKGROUNDS[0];
-    if (viewport) {
-      viewport.style.backgroundImage = `url("${encodeURI(selected.src)}")`;
+  function applyModelVariant(variantId) {
+    const selected = variants.find((variant) => variant.id === variantId) || variants[0];
+    if (viewer && selected) {
+      viewer.setAttribute("src", encodeURI(selected.src));
+      viewer.setAttribute("alt", `${selected.label} 3D character`);
+      viewer.setAttribute("camera-orbit", product.cameraOrbit);
     }
-    bgPicker?.querySelectorAll(".detail-bg-thumb").forEach((btn) => {
-      const isActive = btn.getAttribute("data-bg-id") === selected.id;
+    modelPicker?.querySelectorAll(".detail-model-thumb").forEach((btn) => {
+      const isActive = btn.getAttribute("data-variant-id") === selected.id;
       btn.classList.toggle("is-active", isActive);
       btn.setAttribute("aria-pressed", String(isActive));
     });
   }
 
-  if (bgPicker) {
-    bgPicker.innerHTML = BACKGROUNDS.map(
-      (bg, idx) => `
+  if (modelPicker) {
+    modelPicker.innerHTML = variants.map(
+      (variant, idx) => `
         <button
           type="button"
-          class="detail-bg-thumb${idx === 0 ? " is-active" : ""}"
-          data-bg-id="${bg.id}"
-          aria-label="${escapeHTML(bg.label)} background"
+          class="detail-model-thumb${idx === 0 ? " is-active" : ""}"
+          data-variant-id="${variant.id}"
+          aria-label="${escapeHTML(variant.label)} 3D model"
           aria-pressed="${idx === 0 ? "true" : "false"}"
-          title="${escapeHTML(bg.label)}"
+          title="${escapeHTML(variant.label)}"
         >
-          <img src="${encodeURI(bg.src)}" alt="${escapeHTML(bg.label)}">
+          <model-viewer
+            src="${encodeURI(variant.src)}"
+            alt="${escapeHTML(variant.label)} 3D preview"
+            shadow-intensity="0.8"
+            exposure="1"
+            tone-mapping="neutral"
+            camera-orbit="${product.cameraOrbit}"
+            interaction-prompt="none"
+          ></model-viewer>
         </button>
       `
     ).join("");
 
-    bgPicker.addEventListener("click", (event) => {
-      const thumb = event.target.closest("[data-bg-id]");
+    modelPicker.addEventListener("click", (event) => {
+      const thumb = event.target.closest("[data-variant-id]");
       if (!thumb) return;
-      applyBackground(thumb.getAttribute("data-bg-id"));
+      applyModelVariant(thumb.getAttribute("data-variant-id"));
     });
-
-    applyBackground(BACKGROUNDS[0].id);
   }
+
+  applyModelVariant(variants[0].id);
 
   moreBtn?.addEventListener("click", () => {
     if (!morePanel) return;

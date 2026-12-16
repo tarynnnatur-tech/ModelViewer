@@ -186,7 +186,8 @@ input:focus-visible {
   align-items: center;
   justify-content: center;
   padding: 0 20px;
-  font-size: 1.55rem;
+  font-size: 2.45rem;
+  line-height: 1;
   font-weight: 700;
   letter-spacing: -0.02em;
   color: var(--grey-800);
@@ -590,7 +591,7 @@ input:focus-visible {
 }
 
 /* ==========================================================================
-   Product Detail Page — Split Layout & Background Image Switcher
+   Product Detail Page — Split Layout & 3D Model Variant Switcher
    ========================================================================== */
 
 .detail-main {
@@ -638,54 +639,53 @@ input:focus-visible {
   width: 100%;
   aspect-ratio: 4 / 3;
   background-color: var(--bg-viewport);
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
   border: 1.5px solid var(--border-main);
   border-radius: var(--radius-sm);
   overflow: hidden;
   box-shadow: var(--shadow-card);
-  transition: background-image 0.2s ease;
 }
 
 .detail-viewport model-viewer {
   width: 100%;
   height: 100%;
   display: block;
-  background-color: transparent;
+  background-color: var(--bg-viewport);
   --poster-color: transparent;
 }
 
-/* 4 Square Background Thumbnails Underneath Viewport */
-.detail-bg-picker {
+/* 3 Square 3D Model Preview Thumbnails Underneath Viewport */
+.detail-model-picker {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 14px;
 }
 
-.detail-bg-thumb {
+.detail-model-thumb {
+  position: relative;
   aspect-ratio: 1 / 1;
   padding: 0;
   border: 1.5px solid var(--border-main);
   border-radius: var(--radius-sm);
   overflow: hidden;
-  background-color: var(--bg-muted);
+  background-color: var(--bg-viewport);
   transition: border-color var(--transition), box-shadow var(--transition), transform 0.15s ease;
 }
 
-.detail-bg-thumb img {
+.detail-model-thumb model-viewer {
   width: 100%;
   height: 100%;
   display: block;
-  object-fit: cover;
+  pointer-events: none;
+  background-color: var(--bg-viewport);
+  --poster-color: transparent;
 }
 
-.detail-bg-thumb:hover {
+.detail-model-thumb:hover {
   transform: translateY(-2px);
   box-shadow: var(--shadow-hover);
 }
 
-.detail-bg-thumb.is-active {
+.detail-model-thumb.is-active {
   border-color: var(--pastel-blue-dark);
   box-shadow: 0 0 0 3px var(--pastel-blue-soft);
 }
@@ -1491,7 +1491,7 @@ input:focus-visible {
   }
 
   .brand-logo {
-    font-size: 1.35rem;
+    font-size: 1.95rem;
     padding: 0 8px;
   }
 
@@ -1519,7 +1519,7 @@ input:focus-visible {
     gap: 24px;
   }
 
-  .detail-bg-picker {
+  .detail-model-picker {
     gap: 10px;
   }
 
