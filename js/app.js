@@ -68,7 +68,7 @@ const PRODUCTS = [
       { id: "figure1-3", label: "Zeke — Amber", src: "figure1/3dstagermodel copy 2.glb" }
     ],
     description:
-      "Zeke stands out with his sculpted spiky crown, chunky rounded ears, and wide-leg studio silhouette. Equal parts playful and architectural, he anchors any shelf display with unmistakable MyBud character.",
+      "Zeke stands out with his sculpted spiky hair, chunky rounded headphones, and wide-leg studio silhouette. Equal parts playful and architectural, he anchors any shelf display with unmistakable MyBud character.",
     specs: [
       { label: "Edition", value: "Spiky Dreamer Series" },
       { label: "Material", value: "Matte Soft-Touch Resin" },
